@@ -4,34 +4,34 @@ const response = {
   success: true,
   data: {
     profile: {
-      fullName: "Mohammad Amin Sadeghi",
-      username: "Aydope",
-      dateOfBirth: "2006-06-01T00:00:00.000Z",
-      role: "MERN Stack Developer",
+      fullName: 'Mohammad Amin Sadeghi',
+      username: 'Aydope',
+      dateOfBirth: '2006-06-01T00:00:00.000Z',
+      role: 'MERN Stack Developer',
     },
     technicalSkills: {
       frontend: {
-        languages: ["HTML5", "CSS3", "JavaScript", "TypeScript"],
-        frameworks: ["React"],
+        languages: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript'],
+        frameworks: ['React', 'Next.js'],
       },
       backend: {
-        runtimes: ["Node.js"],
-        frameworks: ["Express.js", "Nest.js", "Fastify"],
-        apiStyle: ["REST"],
-        protocols: ["HTTP", "WebSocket"],
+        runtimes: ['Node.js'],
+        frameworks: ['Express.js', 'Nest.js', 'Fastify'],
+        architecturalStyles: ['REST'],
+        protocols: ['HTTP', 'WebSocket'],
       },
-      database: {
-        type: "NoSQL",
-        primary: ["MongoDB"],
-        odm: ["Mongoose"],
+      databases: {
+        types: ['NoSQL'],
+        primary: ['MongoDB'],
+        odm: ['Mongoose'],
       },
-      tools: ["Git", "GitHub", "GitLab", "Npm", "PWA", "VsCode"],
+      tools: ['Git', 'GitHub', 'GitLab', 'npm', 'PWA', 'VS Code'],
     },
   },
   metadata: {
     lastModified: new Date().toISOString(),
-    visibility: "public",
-    apiVersion: "1.6.2",
+    visibility: 'public',
+    apiVersion: '1.7.0',
   },
 };
 ```
