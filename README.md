@@ -25,26 +25,33 @@ const response = {
         primary: ['MongoDB'],
         odm: ['Mongoose'],
       },
-      tools: ['Git', 'GitHub', 'GitLab', 'npm', 'PWA', 'VS Code'],
+      tooling: {
+        vcs: ["Git", "GitHub", "GitLab"],
+        packageManagers: ["npm", "pnpm", "yarn"],
+        editors: ["VS Code"],
+        others: ["PWA"],
+      },
     },
   },
   metadata: {
     lastModified: new Date().toISOString(),
     visibility: 'public',
-    apiVersion: '1.7.0',
+    apiVersion: '1.7.1',
   },
 };
 ```
 
 <h1 align="center"><img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=35&duration=3000&pause=1000&color=A4E3F8&center=true&vCenter=true&width=720&lines=Hi+I'm+Amin;I'm+a+MERN-Stack+Developer;I+build+modern+and+scalable+web+apps;I+like+writing+clean+and+simple+code;Welcome+to+my+GitHub+profile" alt="Typing SVG"/></h1>
 
-I'm Amin, a 20-year-old developer from Iran. I go by "Aydope" online, and I build modern web applications with JavaScript, TypeScript, Node.js, React, and MongoDB.
+I'm Amin, a developer from Iran, known online as **Aydope** — my personal brand.
 
-My main focus is backend development, especially building REST APIs, authentication systems, database-driven applications, and real-time features. I also work with React and enjoy building complete products from the backend to the frontend.
+I build web applications that businesses can rely on — fast, stable, and built to last. My primary focus is backend development, but I'm comfortable working across the full stack, from designing and developing APIs to building functional and responsive frontend applications.
 
-I’ve built several projects to develop my practical experience, including REST APIs, authentication systems, management platforms, and web applications. I care about clean code, good architecture, problem-solving, and building things that are actually useful.
+I mainly work with JavaScript, TypeScript, Node.js, React, and MongoDB. My experience includes building REST APIs, authentication and authorization systems, database-driven applications, and real-time features.
 
-I’m currently looking for an opportunity where I can contribute to real-world projects, work with a development team, and continue growing as a developer.
+I focus on software engineering, application architecture, and turning business requirements into practical solutions. While I'm not a UI/UX designer, I can translate designs and requirements into clean, responsive, and user-friendly interfaces.
+
+I'm always looking to work on meaningful projects, collaborate with development teams, solve real-world problems, and keep growing as a software developer.
 
 Let's connect on [Telegram](https://t.me/aydope) if you're interested in collaborating on projects or discussing web dev.
 
@@ -52,7 +59,7 @@ Let's connect on [Telegram](https://t.me/aydope) if you're interested in collabo
 
 ### Here are the technologies I work with:
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,git,github,react,npm,nodejs,expressjs,nestjs,mongodb,gitlab,vscode)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,npm,nodejs,expressjs,nestjs,mongodb,git,github,gitlab)
 
 #
 
